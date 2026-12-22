@@ -20,7 +20,7 @@
 - 恒川光太郎『夜市』（2005）
     - <https://books.rakuten.co.jp/rk/668ad35cda664bcaa97a649def60aa90/>
 
-## Books I partially read
+## Books I have partially read
 - 富増章成『「まぁ、いっか。」と心がラクになる東洋哲学　悩むとか、時間のムダだし。』（2025）
     - <https://books.rakuten.co.jp/rk/9469fa39b7243e288956243e42a3eb0e>
 - 村上春樹『１９７３年のピンボール』（1980）
