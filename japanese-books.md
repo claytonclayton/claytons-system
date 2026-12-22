@@ -13,7 +13,7 @@
 - 村上春樹『風の歌を聴け』（1979）
 - 倉敷紺『不登校の幼馴染が学校に行く条件は、毎日俺とキスすることだった』（2021）
     - <https://books.rakuten.co.jp/rk/403716697354320fbe82be3a9f208dc9/>
-- 泉谷一樹『ある日突然、ギャルの許嫁ができた 1』（2022）
+- 泉谷一樹『ある日突然、ギャルの許嫁ができた １』（2022）
     - <https://books.rakuten.co.jp/rk/abfcaabed88c357c9d4f9a0ffccbb568/>
 - 今村夏子『あひる』（2016）
     - <https://books.rakuten.co.jp/rk/05326c8189d23e8c96bcd12617eeec32/>
@@ -25,5 +25,5 @@
     - <https://books.rakuten.co.jp/rk/9469fa39b7243e288956243e42a3eb0e>
 - 村上春樹『１９７３年のピンボール』（1980）
     - <https://books.rakuten.co.jp/rk/aa090e7539093849b0a7a82f127c371d/>
-- 暁なつめ『この素晴らしい世界に祝福を！　あぁ、駄女神さま 1』（2013）
+- 暁なつめ『この素晴らしい世界に祝福を！　あぁ、駄女神さま １』（2013）
     - <https://books.rakuten.co.jp/rk/b9f44b7a669a3b639c1f799bc9eb0b0c/>
