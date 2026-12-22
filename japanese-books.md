@@ -7,17 +7,17 @@
 ## Books I have completely read
 (roughly in the order that I read them)
 
-- サン＝テグジュペリ『星の王子さま』（1943）
+1. サン＝テグジュペリ『星の王子さま』（1943）
     - sorry i forgot which translation this was
-- 吉本ばなな『キッチン』（1988）
-- 村上春樹『風の歌を聴け』（1979）
-- 倉敷紺『不登校の幼馴染が学校に行く条件は、毎日俺とキスすることだった』（2021）
+2. 吉本ばなな『キッチン』（1988）
+3. 村上春樹『風の歌を聴け』（1979）
+ 倉敷紺『不登校の幼馴染が学校に行く条件は、毎日俺とキスすることだった』（2021）
     - <https://books.rakuten.co.jp/rk/403716697354320fbe82be3a9f208dc9/>
-- 泉谷一樹『ある日突然、ギャルの許嫁ができた １』（2022）
+4. 泉谷一樹『ある日突然、ギャルの許嫁ができた １』（2022）
     - <https://books.rakuten.co.jp/rk/abfcaabed88c357c9d4f9a0ffccbb568/>
-- 今村夏子『あひる』（2016）
+5. 今村夏子『あひる』（2016）
     - <https://books.rakuten.co.jp/rk/05326c8189d23e8c96bcd12617eeec32/>
-- 恒川光太郎『夜市』（2005）
+6. 恒川光太郎『夜市』（2005）
     - <https://books.rakuten.co.jp/rk/668ad35cda664bcaa97a649def60aa90/>
 
 ## Books I have partially read
